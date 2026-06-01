@@ -1,0 +1,14 @@
+# Voice & Speech
+speechrecognition>=3.10.0
+pyaudio>=0.2.13
+pyttsx3>=2.90
+
+# AI
+openai>=1.0.0
+
+# GUI — PyQt5 WebEngine (rich Iron Man HUD)
+PyQt5>=5.15.0
+PyQtWebEngine>=5.15.0
+
+# macOS TTS fix
+pyobjc-framework-Cocoa>=9.0; sys_platform == "darwin"
